@@ -179,3 +179,10 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# HAB_Phase1 project-specific
+# Runtime outputs
+outputs/
+
+# Full dataset (not redistributable)
+data/UCDavis_Data_for_Analysis2_220days_ToxinProdMicrocystis.csv
